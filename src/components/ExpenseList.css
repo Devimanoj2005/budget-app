@@ -1,0 +1,19 @@
+.expense-list {
+  list-style: none;
+  padding: 0;
+}
+
+.expense-list__item {
+  display: flex;
+  justify-content: space-between;
+  background-color: #f3f3f3;
+  padding: 0.8rem;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+}
+
+.expense-list__fallback {
+  color: #888;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}

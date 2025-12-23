@@ -1,0 +1,16 @@
+.App {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #40005d;
+}
+
+.total-expense {
+  margin-top: 1.5rem;
+  color: #ff0000;
+}

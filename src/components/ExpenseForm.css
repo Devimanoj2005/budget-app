@@ -1,0 +1,25 @@
+.expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.expense-form input {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.expense-form button {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #40005d;
+  color: white;
+  cursor: pointer;
+}
+
+.expense-form button:hover {
+  background-color: #510674;
+}
